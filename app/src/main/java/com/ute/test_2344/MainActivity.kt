@@ -12,11 +12,11 @@ class MainActivity : AppCompatActivity() {
     private val ds = mutableListOf<VatTu>()
     private var demMa_2344 = 0
     private var maDangChon_2344: String? = null
-
+    private val phienNhan_2344 = PhienNhan()
     private lateinit var edtMaQuay: EditText
     private lateinit var edtTenVatTu: EditText
     private lateinit var edtTonDau: EditText
-    private lateinit var btnThem: Button
+    private lateinit var btnKiemTra: Button
     private lateinit var rvVatTu: RecyclerView
     private lateinit var txtDangChon: TextView
     private lateinit var adapter: VatTuAdapter
@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
         edtMaQuay = findViewById(R.id.edtMaQuay)
         edtTenVatTu = findViewById(R.id.edtTenVatTu)
         edtTonDau = findViewById(R.id.edtTonDau)
-        btnThem = findViewById(R.id.btnThem)
+        btnKiemTra = findViewById(R.id.btnKiemTra)
         rvVatTu = findViewById(R.id.rvVatTu)
         txtDangChon = findViewById(R.id.txtDangChon)
 
@@ -36,7 +36,7 @@ class MainActivity : AppCompatActivity() {
         rvVatTu.layoutManager = LinearLayoutManager(this)
         rvVatTu.adapter = adapter
 
-        btnThem.setOnClickListener { themVatTu_2344() }
+        btnKiemTra.setOnClickListener { themVatTu_2344() }
     }
 
     private fun themVatTu_2344() {

@@ -20,10 +20,10 @@
         android:layout_height="wrap_content"
         android:hint="TonDau" />
     <Button
-        android:id="@+id/btnThem"
+        android:id="@+id/btnKiemTra"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Them" />
+        android:hint="KiemTra" />
     <EditText
         android:id="@+id/txtDangChon"
         android:layout_width="match_parent"
@@ -34,4 +34,15 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"/>
+    <TextView
+        android:id="@+id/txtTong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tổng: 0" />
+
+    <TextView
+        android:id="@+id/txtConLai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Còn lại: 9" />
 </LinearLayout>
